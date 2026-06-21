@@ -1,0 +1,31 @@
+Python 3.14.5 (main, May 21 2026, 23:23:37) [GCC 16.1.1 20260430] on linux
+Enter "help" below or click "Help" above for more information.
+>>> A=5
+>>> print('A.:',A)
+A.: 5
+>>> print("A={0}".format(A))
+A=5
+>>> print(f"A={A}")
+A=5
+>>> print('A='+strr(A))
+Traceback (most recent call last):
+  File "<pyshell#5>", line 1, in <module>
+    print('A='+strr(A))
+NameError: name 'strr' is not defined. Did you mean: 'str'?
+>>> print('A='+str(A))
+A=5
+>>> print("Hedef: {ip}, Durum: {stat}".format(ip="127.0.0.1", stat="Kapalı"))
+... # Çıktı: Hedef: 127.0.0.1, Durum: Kapalı
+Hedef: 127.0.0.1, Durum: Kapalı
+>>> # {0} ilk değişkeni, {1} ikinciyi alır
+... print("{1} ve {0}".format("Siber", "Güvenlik"))
+... # Çıktı: Güvenlik ve Siber
+Güvenlik ve Siber
+>>> Hedef: 127.0.0.1, Durum: Kapalı
+SyntaxError: invalid syntax
+>>> 
+>>> isim = "İrem"
+... print(f"Kullanıcı {isim} sisteme giriş yaptı.")
+SyntaxError: multiple statements found while compiling a single statement
+>>> 
+>>> #Sadece tırnağın başına bir f harfi koyuyorsun ve değişkeni doğrudan {} içine yazıyorsun. Bu kadar!
